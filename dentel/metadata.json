@@ -1,0 +1,6 @@
+{
+  "name": "Dental Care Dental Studio",
+  "description": "Award-winning, luxury dental clinic in Dublin, Ireland. Specializing in cosmetic dentistry, dental implants, Invisalign, and patient-first premium care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
